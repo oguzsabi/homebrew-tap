@@ -4,7 +4,7 @@ cask "dustbunny" do
 
   url "https://github.com/oguzsabi/Dustbunny/releases/download/v#{version}/Dustbunny-#{version}.dmg"
   name "Dustbunny"
-  desc "Mac cleaner that moves only what you pick to the Trash"
+  desc "Cleaner that moves only what you pick to the Trash"
   homepage "https://github.com/oguzsabi/Dustbunny"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "dustbunny" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Dustbunny.app"
 
