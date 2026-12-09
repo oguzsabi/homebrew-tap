@@ -1,6 +1,6 @@
 cask "dustbunny" do
-  version "2.0.4"
-  sha256 "87f7e5cdea00002499a4a338d845b24527eda46a329634a31b16510873aef568"
+  version "2.1.0"
+  sha256 "c0b0194f95d0d64465e1953ac4d08db00e58566f0f131af8faa8e55e6def8bad"
 
   url "https://github.com/oguzsabi/Dustbunny/releases/download/v#{version}/Dustbunny-#{version}.dmg"
   name "Dustbunny"
@@ -15,6 +15,7 @@ cask "dustbunny" do
   depends_on macos: :sonoma
 
   app "Dustbunny.app"
+  binary "#{appdir}/Dustbunny.app/Contents/MacOS/Dustbunny", target: "dustbunny"
 
   zap trash: [
     "~/Library/Application Support/Dustbunny",
