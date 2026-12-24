@@ -1,6 +1,6 @@
 cask "dustbunny" do
-  version "2.7.2"
-  sha256 "20f499d48ec64a0350273cf9c6060645e4cf3e0bb55b9b1c860c70f9322a3d97"
+  version "2.7.3"
+  sha256 "f8cd449212d7c5f3a7cf039b0eab5991ff9e50513b7d1771237b70de149518d4"
 
   url "https://github.com/oguzsabi/Dustbunny/releases/download/v#{version}/Dustbunny-#{version}.dmg"
   name "Dustbunny"
